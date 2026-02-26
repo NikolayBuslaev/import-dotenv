@@ -1,0 +1,36 @@
+# Environment Variables - SENSITIVE DATA
+.env
+.env.local
+.env.*.local
+.env.production.local
+.env.development.local
+
+# PowerShell specific
+*.psm1-bak
+.vscode/
+*.PrivateKey
+
+# OS specific
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE specific
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# Python (in case of mixed scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node (in case of mixed scripts)
+node_modules/
+npm-debug.log
+yarn-error.log
+CLAUDE.md
